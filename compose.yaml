@@ -1,0 +1,24 @@
+services:
+  train:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+    env_file:
+      - .env
+    volumes:
+      - model_data:/app/models
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    volumes:
+      - model_data:/app/models
+    depends_on:
+      train:
+        condition: service_completed_successfully
+
+volumes:
+  model_data:
