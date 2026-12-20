@@ -16,6 +16,15 @@
 
 Файл с моделью я не добавляла
 
+# ДЗ2
+* 03_mlflow.ipynb - ноутбук с логированием экспериментов MLflow со сравнением запусков через mlflow.search_runs()
+* tests/ - тесты pytest
+* .github/workflows/tests.yml - GitHub Actions workflow для автоматического запуска pytest
+* app.py - Streamlit-приложение для анализа предсказаний
+* base_predictions.csv, new_predictions.csv - примеры CSV с предсказаниями для Streamlit
+
+---
+
 ## S3
 Для доступа к данным используется S3-совместимое хранилище (Яндекс Облако)
 Перед запуском надо создать в корне проекта файл .env со следующими переменными:
