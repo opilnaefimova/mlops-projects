@@ -4,3 +4,5 @@ boto3
 python-dotenv
 fastapi
 uvicorn
+pytest
+httpx

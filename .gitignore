@@ -2,3 +2,6 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pkl
+mlruns/
+mlflow.db
+.pytest_cache/
